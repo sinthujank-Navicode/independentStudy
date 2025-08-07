@@ -2,8 +2,8 @@ import React, { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import { NavLink } from "react-router-dom";
 import { GiHamburgerMenu } from "react-icons/gi";
-import { logout } from "../store/slices/userSlice";
 import { toast } from "react-toastify";
+import { logout } from "../store/slices/userSlice";
 
 const Navbar = () => {
   const [show, setShow] = useState(false);
@@ -13,13 +13,14 @@ const Navbar = () => {
   const handleLogout = () => {
     dispatch(logout());
     toast.success("Logged out successfully.");
+    setShow(false);
   };
 
   return (
     <>
       <nav className={show ? "navbar show_navbar" : "navbar"}>
         <div className="logo">
-          <img src="" alt="logo" />
+          <img src="/logo.png" alt="logo" />
         </div>
         <div className="links">
           <ul>
@@ -46,25 +47,29 @@ const Navbar = () => {
               </NavLink>
             </li>
             <li>
-              <a href="http://localhost:5174/">RESUME</a>
+              <a
+                href="http://localhost:5174/"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setShow(false)}
+              >
+                RESUME
+              </a>
             </li>
 
             {isAuthenticated && (
-              <li>
-                <NavLink
-                  to="/dashboard"
-                  onClick={() => setShow(false)}
-                  className={({ isActive }) =>
-                    isActive ? "text-blue-600" : undefined
-                  }
-                >
-                  DASHBOARD
-                </NavLink>
-              </li>
-            )}
-
-            {isAuthenticated ? (
               <>
+                <li>
+                  <NavLink
+                    to="/dashboard"
+                    onClick={() => setShow(false)}
+                    className={({ isActive }) =>
+                      isActive ? "text-blue-600" : undefined
+                    }
+                  >
+                    DASHBOARD
+                  </NavLink>
+                </li>
                 {/* <li>
                   <NavLink
                     to="/rd"
@@ -79,13 +84,15 @@ const Navbar = () => {
                 <li>
                   <button
                     onClick={handleLogout}
-                    className="px-4 py-1 border border-red-600 text-red-600 rounded-lg hover:bg-red-50 transition-colors font-medium"
+                    className="px-4 py-1 border border-red-500 text-red-600 rounded-lg hover:bg-red-50 transition-colors font-medium"
                   >
                     LOGOUT
                   </button>
                 </li>
               </>
-            ) : (
+            )}
+
+            {!isAuthenticated && (
               <li className="px-4 py-1 border border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 transition-colors font-medium">
                 <NavLink
                   to="/login"

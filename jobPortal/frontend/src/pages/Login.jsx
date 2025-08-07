@@ -88,7 +88,7 @@ const Login = () => {
             placeholder="youremail@gmail.com"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="w-full border rounded-lg py-2 px-10 focus:outline-none focus:ring-2 focus:ring-purple-500"
+    className="w-full border border-gray-270 rounded-lg py-2 px-10 focus:outline-none focus:border-blue-600"
           />
           <MdOutlineMailOutline className="absolute left-3 top-3 text-gray-400" />
         </div>
@@ -99,16 +99,17 @@ const Login = () => {
         <label className="block text-sm font-medium text-gray-700 mb-1">
           Password
         </label>
-        <div className="relative">
-          <input
-            type="password"
-            placeholder="Your Password"
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            className="w-full border rounded-lg py-2 px-10 focus:outline-none focus:ring-2 focus:ring-purple-500"
-          />
-          <RiLock2Fill className="absolute left-3 top-3 text-gray-400" />
-        </div>
+      <div className="relative ">
+  <input
+    type="password"
+    placeholder="Your Password"
+    value={password}
+    onChange={(e) => setPassword(e.target.value)}
+    className="w-full border border-gray-270 rounded-lg py-2 px-10 focus:outline-none focus:border-blue-600"
+  />
+  <RiLock2Fill className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
+</div>
+
       </div>
 
       {/* Submit Button */}

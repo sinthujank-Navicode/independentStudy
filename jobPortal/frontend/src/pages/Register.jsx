@@ -90,7 +90,9 @@ const Register = () => {
       <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-100 via-sky-50 to-indigo-100 p-6">
         <div className="w-full max-w-2xl bg-white p-8 rounded-xl shadow-md">
           <div className="text-center mb-6">
-            <h3 className="text-2xl font-bold text-gray-800 overflow hidden">Join JobHub</h3>
+            <h3 className="text-2xl font-bold text-gray-800 overflow hidden">
+              Join JobHub
+            </h3>
             <p className="text-sm text-gray-500">
               Create your account and start your career journey
             </p>
@@ -136,7 +138,7 @@ const Register = () => {
                   placeholder="Enter your full name"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  className="w-full border rounded-lg py-2 px-10 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full border border-gray-270 rounded-lg py-2 px-10 focus:outline-none focus:border-blue-600"
                 />
                 <FaPencilAlt className="absolute left-3 top-3 text-gray-400" />
               </div>
@@ -153,7 +155,7 @@ const Register = () => {
                   placeholder="youremail@gmail.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full border rounded-lg py-2 px-10 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full border border-gray-270 rounded-lg py-2 px-10 focus:outline-none focus:border-blue-600"
                 />
                 <MdOutlineMailOutline className="absolute left-3 top-3 text-gray-400" />
               </div>
@@ -170,7 +172,7 @@ const Register = () => {
                   placeholder="111-222-333"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  className="w-full border rounded-lg py-2 px-10 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full border border-gray-270 rounded-lg py-2 px-10 focus:outline-none focus:border-blue-600"
                 />
                 <FaPhoneFlip className="absolute left-3 top-3 text-gray-400" />
               </div>
@@ -187,7 +189,7 @@ const Register = () => {
                   placeholder="Your Address"
                   value={address}
                   onChange={(e) => setAddress(e.target.value)}
-                  className="w-full border rounded-lg py-2 px-10 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full border border-gray-270 rounded-lg py-2 px-10 focus:outline-none focus:border-blue-600"
                 />
                 <FaAddressBook className="absolute left-3 top-3 text-gray-400" />
               </div>
@@ -204,7 +206,7 @@ const Register = () => {
                   placeholder="Create a password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full border rounded-lg py-2 px-10 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                  className="w-full border border-gray-270 rounded-lg py-2 px-10 focus:outline-none focus:border-blue-600"
                 />
                 <RiLock2Fill className="absolute left-3 top-3 text-gray-400" />
               </div>
@@ -229,7 +231,7 @@ const Register = () => {
                                 e.target.value
                               )
                             }
-                            className="w-full border rounded-lg py-2 px-4 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                            className="w-full  border border-gray-270 rounded-lg py-2 px-4  focus:outline-none focus:border-blue-600"
                           >
                             <option value="">Your Niche</option>
                             {nichesArray.map((niche, index) => (
@@ -253,7 +255,7 @@ const Register = () => {
                     value={coverLetter}
                     onChange={(e) => setCoverLetter(e.target.value)}
                     rows={5}
-                    className="w-full border rounded-lg p-3 mt-1 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                    className="w-full border border-gray-270 rounded-lg py-2 px-10 focus:outline-none focus:border-blue-600"
                   ></textarea>
                 </div>
 
